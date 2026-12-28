@@ -6,7 +6,7 @@
 
 ## Télécharger
 
-**[Télécharger XABY pour Windows](https://github.com/arms237/xaby/releases/latest/download/XABY.zip)** (environ 220 Mo, Windows 10 ou 11)
+**[Télécharger XABY pour Windows](https://github.com/arms237/xaby/releases/download/v0.22.0/XABY.zip)** (environ 220 Mo, Windows 10 ou 11)
 
 1. Extrais le dossier `XABY` où tu veux, puis ouvre `XABY.exe`.
 2. Windows peut afficher une alerte, car l'app n'est pas encore signée : **Informations complémentaires**, puis **Exécuter quand même**.
